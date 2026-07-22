@@ -39,7 +39,7 @@ The automation demonstration covers the following workflow:
 
 The following video demonstrates the execution of the Selenium automation workflow.
 
-### ▶️ [Watch Automation Demo Video](https://drive.google.com/file/d/1GIJT0khQ_WD7f9eQyxqmDqihyd2rT7-h/view?usp=drivesdk)
+### ▶️ [Watch Automation Demo Video](https://drive.google.com/file/d/1EHK86PuE8ADZoYPsWkRvU6JW6bD9dCNG/view?usp=drive_link)
 
 ---
 

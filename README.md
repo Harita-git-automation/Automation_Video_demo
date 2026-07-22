@@ -43,7 +43,7 @@ The following video demonstrates the execution of the Selenium automation workfl
 
 ---
 
-## kills Demonstrated
+## Skills Demonstrated
 
 * Selenium WebDriver
 * Python Automation

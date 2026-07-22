@@ -6,8 +6,6 @@ This repository showcases a practical **Web UI Test Automation Demo** developed 
 
 The demonstration highlights practical experience in browser automation, web element interaction, synchronization, automated workflow execution, and validation of expected application behavior.
 
-> **Note:** The automation demo uses a publicly accessible demo environment. Application credentials and data may change over time.
-
 ---
 
 ## Technologies Used
@@ -59,8 +57,6 @@ The following video demonstrates the execution of the Selenium automation workfl
 ## 📁 Project Information
 
 This repository is created as a **portfolio demonstration** of practical QA and test automation experience.
-
-The automation source code is not included because the demonstration uses a public demo environment with application credentials and configurations that may change over time.
 
 ---
 
